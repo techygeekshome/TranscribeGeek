@@ -10,7 +10,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/TranscribeGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/TranscribeGeek/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)](#download)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=transcribegeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#download) · [What it does](#what-it-does) · [Speech models](#speech-models) · [Who is speaking](#who-is-speaking) · [Requirements](#requirements)
@@ -32,14 +32,14 @@ you want one. It runs OpenAI's Whisper speech models locally through
 [whisper.cpp](https://github.com/ggerganov/whisper.cpp). There is no account, no server, no
 upload and no per-minute limit. The recording never leaves the computer it is on.
 
-Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/) range.
+Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/?utm_source=github&utm_medium=referral&utm_campaign=transcribegeek) range.
 
 ---
 
 ## Download
 
 **[Download the latest release](https://github.com/techygeekshome/TranscribeGeek/releases/latest)**, or read about it on the
-**[TranscribeGeek product page](https://techygeekshome.info/transcribegeek/)**.
+**[TranscribeGeek product page](https://techygeekshome.info/transcribegeek/?utm_source=github&utm_medium=referral&utm_campaign=transcribegeek)**.
 
 Windows 10 or 11, 64-bit. Nothing else to install.
 
