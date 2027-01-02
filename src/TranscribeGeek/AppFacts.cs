@@ -23,6 +23,14 @@ internal static class AppFacts
         ProductUrl = "https://techygeekshome.info/transcribegeek/",
         IconUri = "avares://TranscribeGeek/Assets/transcribegeek.png",
         LicenceLine = "Free to use, including at work. GPL-3.0. No paid tier, ever.",
+        Guides = new[]
+        {
+            new Guide("Clean up a noisy recording first", "https://techygeekshome.info/soundgeek-free-audio-cleanup-windows/"),
+            new Guide("Translate subtitles and documents", "https://techygeekshome.info/lingogeek-free-offline-document-translator-windows/"),
+            new Guide("Get the transcript of a YouTube video", "https://techygeekshome.info/new-browser-extensions-ai-chat-exporter-tab-session-saver-youtube-transcript/"),
+            new Guide("Convert MKV to MP4", "https://techygeekshome.info/convert-mkv-to-mp4/"),
+            new Guide("Better sound on video calls", "https://techygeekshome.info/webcam-microphone-video-call-quality/")
+        },
         Credits = new[]
         {
             new Credit("Whisper.net", "MIT", "https://github.com/sandrohanea/whisper.net"),

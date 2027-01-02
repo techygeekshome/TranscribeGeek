@@ -13,7 +13,8 @@ namespace TranscribeGeek.Core.Services;
 ///
 /// Every download is checked against a size and a SHA-256 recorded here before it is kept. A
 /// file that does not match is deleted rather than used, so the app runs the exact models it
-/// was tested with or it runs none at all.
+/// was tested with or it runs none at all. Both addresses name one exact version: the publisher
+/// replaced the second file in November 2026, and a moving address then refuses every download.
 /// </summary>
 public static class SpeakerModelCatalog
 {
@@ -24,7 +25,7 @@ public static class SpeakerModelCatalog
     /// <summary>Splits the recording into stretches of one voice.</summary>
     public static readonly SpeakerModelFile Segmentation = new(
         "pyannote-segmentation-3-0.onnx",
-        "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0/resolve/main/model.onnx",
+        "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0/resolve/9403a6902bb58e3d5ae8c7e77c3422de279db2e0/model.onnx",
         5_992_913,
         "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
         "pyannote segmentation 3.0, CNRS, MIT");
@@ -32,7 +33,7 @@ public static class SpeakerModelCatalog
     /// <summary>Turns a stretch of speech into a fingerprint that can be matched to another stretch.</summary>
     public static readonly SpeakerModelFile Embedding = new(
         "campplus-voxceleb-16k.onnx",
-        "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx",
+        "https://huggingface.co/csukuangfj/speaker-embedding-models/resolve/0743f301363dec56491a490f6d6cbc9d67f9a3bf/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx",
         29_596_978,
         "357a834f702b80161e5b981182c038e18553c1f2ca752ed6cec2052365d4129b",
         "CAM++ from 3D-Speaker, Apache-2.0");
